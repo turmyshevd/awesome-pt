@@ -53,6 +53,7 @@ Awesome books on Performance Testing
 ## Tools
 
 - [Apache JMeter](https://jmeter.apache.org)
+- [BitDive](https://bitdive.io) - Performance testing for Java/Kotlin that captures real traffic and replays at scale with method-level latency measurement
 - [Gatling](https://gatling.io/)
 - [Microfocus LoadRunner](https://www.microfocus.com/en-us/products/loadrunner-professional/overview)
 - [Locust](https://locust.io/)
